@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoStream Control PWA</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>AutoStream Control PWA</h1>
+      <div class="grid">
+        <input id="workerUrl" placeholder="https://autostream-control-worker.<subdo>.workers.dev" />
+        <input id="adminPin" type="password" placeholder="ADMIN_PIN" />
+        <button id="saveAuth" class="secondary">Simpan & Muat</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Buat Proyek Baru</h2>
+      <div class="grid">
+        <input id="title" placeholder="Judul proyek" />
+        <select id="mode">
+          <option value="MANUAL_TOPIC">MANUAL_TOPIC</option>
+          <option value="TRENDING">TRENDING</option>
+          <option value="REFERENCE_VIDEO">REFERENCE_VIDEO</option>
+        </select>
+        <input id="topic" placeholder="Topik / keyword" />
+        <input id="referenceUrl" placeholder="URL referensi YouTube (opsional)" />
+      </div>
+      <div class="row" style="margin-top:10px;">
+        <input id="gdriveFolderId" placeholder="Google Drive Folder ID (opsional)" style="flex:1;" />
+        <button id="createBtn">Jalankan Pipeline</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="row" style="justify-content:space-between;">
+        <h2>Daftar Proyek</h2>
+        <button id="refreshBtn" class="secondary">Refresh</button>
+      </div>
+      <div id="projectsList" class="muted">Belum dimuat.</div>
+    </div>
+
+    <div class="card">
+      <h2>Log Terbaru</h2>
+      <pre id="logsBox">Belum ada log.</pre>
+    </div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

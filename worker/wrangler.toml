@@ -1,0 +1,14 @@
+name = "autostream-control-worker"
+main = "src/index.js"
+compatibility_date = "2025-05-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "autostream_db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+REPO_ANALYZER = "autostream-1-analyzer"
+REPO_SCRIPTER = "autostream-2-scripter"
+REPO_EDITOR = "autostream-3-editor"
+REPO_PUBLISHER = "autostream-4-publisher"
